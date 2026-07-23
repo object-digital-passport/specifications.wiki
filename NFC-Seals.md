@@ -4,20 +4,21 @@
 
 A physical seal ties the passport to the physical object. ODP supports numbered tamper-evident seals (checked by eye) and **NFC crypto chips** — currently NXP **NTAG 424 DNA** and its **TagTamper** variant (detects if the seal was ever peeled off).
 
+**Since v0.6 a seal is optional.** The mandatory identification for a physical object is the anchor minimum — photo + dimensions + materials + distinguishing features (see [Object ID Profile](Object-ID-Profile)). A seal is an *additional* anchor (`nfc` or `numbered_seal`) on top of that minimum, recommended for high-value objects. Its data lives in the passport's `anchors[]` block and is integrity-anchored on-chain via `dataHash` / `anchorsHash` — there are no dedicated on-chain seal fields anymore.
+
 ## What an NFC check actually proves (be honest with yourself)
 
-Since v0.6 the spec defines two verification profiles with very different guarantees:
+The v0.6 verification model is **published-key symmetric challenge-response**: the chip's 16-byte EV2 application key is published inside the integrity-anchored `nfc` anchor, and the verifier's phone runs NTAG 424 DNA's native mutual authentication (EV2) with that key.
 
-| | **Profile A** — published key (legacy) | **Profile B** — issuer-verified SDM (recommended for valuables) |
-| --- | --- | --- |
-| How it works | The chip's AES key is published on-chain; any phone can run a challenge-response | The key stays **secret with the issuer**; every tap produces a fresh one-time code (CMAC + counter), checked by the issuer's endpoint |
-| What a PASS means | The tag was programmed with the publicly known key | This exact tap came from a chip holding the secret key, and it's not a replay |
-| Can it be cloned? | **Yes** — the key is public, anyone can program a blank chip with it. Treat as a presence indicator only | **No**, as long as the issuer's key isn't leaked |
-| Needs internet? | No | Yes (issuer's verification service) |
+| A PASS means | A PASS does **not** mean |
+| --- | --- |
+| A live chip holding the anchored key is physically present — not just a copied URL or QR | That the chip is unique: the key is public, so a determined forger can program another NTAG 424 with the same key |
+| The chip answered a fresh challenge (not a replayed recording) | That the *object* is authentic — that's what the identification anchors and human expertise are for |
+| With **TagTamper**: the seal loop has never been opened (permanent `TAMPERED` flag otherwise) | That a thief with the original object and seal can be detected |
 
-Rule of thumb: for expensive objects, ask the issuer to use **Profile B**. Profile A is a convenience layer, never proof of authenticity — a verifier that shows "authentic" from a Profile A check alone is lying to you.
+What the check **does** block: URL-only fake tags, wrong chips carrying another key, and physically opened TagTamper seals. The reference Android companion additionally requires an authenticated **UID match** and an `INTACT` TagTamper state before reporting a scan as *high assurance*.
 
-Details: [assurance matrix in the spec](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#seal-verification-profiles-and-assurance-matrix-normative).
+Rule of thumb: treat an NFC PASS as one strong anchor among several, never as "authentic" by itself — a verifier that claims authenticity from a chip check alone is overselling. Full model and its honest limits: [SPEC §6 — Physical Seal](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#6-physical-seal).
 
 ## Phone support
 
@@ -27,15 +28,15 @@ Full support today: reading, EV2 challenge-response, TagTamper status, and chip 
 
 ### iPhone
 
-- **Verifying a Profile B (SDM) seal — works out of the box.** The chip emits a normal URL with the one-time code; iPhone XS and newer read NFC tags in the background — tap the object, the verify link opens, done. No app needed. (iPhone 7–X can read via a Core NFC app.)
-- **Profile A challenge-response and TagTamper status — needs a native iOS app.** iOS gives apps low-level access (ISO 7816 APDUs via Core NFC, iOS 13+), so an iOS companion is technically possible — it just doesn't exist yet. Safari has no Web NFC, so a browser-only flow can't do it.
-- **Provisioning (writing keys, enabling SDM/TagTamper) from an iPhone — same story:** possible only inside a native app with Core NFC; today issuers provision chips with the Android companion.
+- **Opening the verify link — works out of the box.** The chip carries a normal URL; iPhone XS and newer read NFC tags in the background — tap the object and the Verify page opens with the passport's on-chain record. No app needed.
+- **EV2 challenge-response and TagTamper status — need a native iOS app.** iOS does give apps low-level access (ISO 7816 APDUs via Core NFC, iOS 13+), so an iOS companion is technically possible — it just doesn't exist yet. Safari has no Web NFC, so a browser-only flow can't do it.
+- **Provisioning (writing keys, enabling TagTamper) from an iPhone — same story:** possible only inside a native app; today issuers provision chips with the Android companion.
 
-Practical takeaway: **Profile B is the most iPhone-friendly option** — background tag reading covers the whole verification flow for end users.
+Practical takeaway: an iPhone user today gets the document-level verification (hashes, card, anchors) plus the tap-to-open convenience; the cryptographic chip check itself currently requires an Android device.
 
 ## For issuers: the required order
 
-1. Provision the chip **before** minting (load keys, enable TagTamper if used).
+1. Provision the chip **before** minting (load the EV2 key, enable TagTamper if used).
 2. Scan the live chip and import its data into the passport form — this prevents publishing a wrong UID or key on-chain.
 3. Mint; then write the verify URL onto the chip.
 

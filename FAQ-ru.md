@@ -24,11 +24,11 @@
 
 ### Можно ли изменить паспорт после выпуска?
 
-Основное содержимое — нет (в этом суть: отпечаток вечен). Операционные поля обновляются: ссылка на хостинг, текущий владелец (передача), грубый статус/местоположение, заметки о состоянии. Институции могут со временем добавлять proof-записи.
+Ядро — никогда, включая on-chain карточку (название, автор, краткое описание): опечатка в ней означает отзыв и выпуск нового паспорта. То, что меняется со временем — владелец, статус, огрублённое местонахождение, состояние, повреждения, реставрации, — с v0.6 записывается **append-only событиями**: новые записи добавляются, ничего не переписывается, вся история остаётся видимой. Ссылку на хостинг можно обновлять, а институции могут со временем добавлять proof-записи.
 
 ### Насколько это приватно?
 
-Всё, что попадает **в блокчейн, публично навсегда** — включая историю изменений. Не указывайте в on-chain полях точные адреса, персональные данные и цены ([правила](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#privacy-of-current-state-fields-normative)). Файл `.odpass` может оставаться полностью приватным: минтите с пустой ссылкой и делитесь только с теми, с кем хотите.
+Всё, что попадает **в блокчейн, публично навсегда** — включая историю изменений. Не указывайте в on-chain полях точные адреса, персональные данные и цены ([правила](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)). Файл `.odpass` может оставаться полностью приватным: минтите с пустой ссылкой и делитесь только с теми, с кем хотите.
 
 ### Зачем вообще блокчейн?
 
@@ -40,4 +40,4 @@ Polygon PoS (дёшево, устоялся). Протокол версиони�
 
 ### Могу ли я сделать своё приложение или сайт на ODP?
 
-Да — лицензия MIT, открытая спецификация, [JSON Schema](https://github.com/object-digital-passport/object-digital-passport/blob/main/schema/passport-0.6.schema.json), референсный веб-интерфейс и контракты в репозитории. Читайте [спецификацию](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md) и приходите в [Discussions](https://github.com/object-digital-passport/object-digital-passport/discussions).
+Да — лицензия MIT, открытая спецификация, [каноническая форма passport.json](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#9-passport-json), референсный веб-интерфейс и контракты в репозитории. Читайте [спецификацию](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md) и приходите в [Discussions](https://github.com/object-digital-passport/object-digital-passport/discussions).

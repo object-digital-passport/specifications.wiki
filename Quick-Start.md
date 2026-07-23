@@ -25,9 +25,9 @@ If you have the object's `.odpass` file (a ZIP the creator gives you), you can d
 ## Mint your first passport (~$0.01)
 
 1. Open the [Passport page](https://object-digital-passport.github.io/object-digital-passport/passport.html) and connect the registered wallet.
-2. Fill in the object: title, description, photos, physical details (materials, dimensions, marks), and — recommended — the [Object ID fields](Object-ID-Profile) (subject, distinguishing features).
-3. Physical objects need a **seal**: a numbered tamper-evident sticker, or an NFC chip (see [NFC Seals](NFC-Seals)).
-4. Mint. Only fingerprints (hashes) go on-chain — photos and details stay in your `.odpass` file.
+2. Fill in the object: title, author, short description — these become the passport's readable **on-chain card** — plus photos and the [Object ID identification anchors](Object-ID-Profile). For a physical object the **hard minimum is enforced**: at least one photo, dimensions, materials, and distinguishing features — the passport won't mint without them. A digital object needs its exact file hash.
+3. A **seal is optional** (since v0.6): a numbered tamper-evident sticker or an NFC chip adds a stronger physical binding on top of the minimum (see [NFC Seals](NFC-Seals)) — recommended for high-value objects.
+4. Mint. The card goes on-chain readable; everything else goes as fingerprints (hashes) — photos and details stay in your `.odpass` file. Later changes (sales, damage, restoration) are recorded as **append-only events**: added, never rewritten.
 5. **Download and keep the `.odpass` bundle.** It's your passport's full content; the chain only stores its fingerprint. Host it publicly (then everyone can verify via the web), or keep it private and share on request.
 6. Put the Passport ID on the object: printed, QR code, or NFC.
 
@@ -36,4 +36,4 @@ If you have the object's `.odpass` file (a ZIP the creator gives you), you can d
 - 📁 **Never lose your `.odpass`** — the chain can't restore it.
 - 🔑 **Never lose the wallet** — profiles can't be recovered (passports already minted stay valid).
 - 📢 **Publish your profile ID** on channels you control — it's the trust anchor.
-- 🗺️ **Don't put exact locations on-chain** — mutable state is public forever ([privacy rules](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#privacy-of-current-state-fields-normative)).
+- 🗺️ **Don't put exact locations on-chain** — mutable state is public forever ([privacy rules](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).

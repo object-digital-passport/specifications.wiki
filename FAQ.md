@@ -24,11 +24,11 @@ The record can't be forged — but anyone can register *something* and print a Q
 
 ### Can I edit a passport after minting?
 
-Core content — no (that's the point: the fingerprint is permanent). Operational fields can be updated: the hosting link, current owner (transfer), coarse status/location, and condition notes. Institutions can add proof records over time.
+Core content — never, including the on-chain card (title, author, short description): a typo there means revoking and issuing a fresh passport. What changes over time — owner, status, coarse location, condition, damage, restoration — is recorded as **append-only events** since v0.6: new entries are added, nothing is ever rewritten, and the full history stays visible. The hosting link can be updated, and institutions can add proof records over time.
 
 ### Is my data private?
 
-Everything you put **on-chain is public forever** — including update history. Keep precise locations, personal data, and prices out of on-chain fields ([rules](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#privacy-of-current-state-fields-normative)). The `.odpass` bundle can stay fully private: mint with an empty link and share the file only with people you choose.
+Everything you put **on-chain is public forever** — including update history. Keep precise locations, personal data, and prices out of on-chain fields ([rules](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)). The `.odpass` bundle can stay fully private: mint with an empty link and share the file only with people you choose.
 
 ### Why blockchain at all?
 
@@ -40,4 +40,4 @@ Polygon PoS (cheap, established). The protocol is versioned; each 0.x line is a 
 
 ### Can I build my own app / site on ODP?
 
-Yes — MIT license, open spec, [JSON Schema](https://github.com/object-digital-passport/object-digital-passport/blob/main/schema/passport-0.6.schema.json), reference web UI and contracts in the repo. Read the [spec](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md) and join [Discussions](https://github.com/object-digital-passport/object-digital-passport/discussions).
+Yes — MIT license, open spec, the [canonical passport.json shape](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#9-passport-json), reference web UI and contracts in the repo. Read the [spec](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md) and join [Discussions](https://github.com/object-digital-passport/object-digital-passport/discussions).
