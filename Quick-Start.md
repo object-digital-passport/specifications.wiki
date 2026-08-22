@@ -2,6 +2,10 @@
 
 > 🇬🇧 **English** · [🇷🇺 Русский](Quick-Start-ru)
 
+> This walks through the **reference website** as one worked example. Anything specific to
+> that site — screens, buttons, wallet problems — is documented in its own wiki:
+> **[Using the reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki)**. The rules below hold for any implementation.
+
 ## Verify an object (no wallet, no cost, 2 minutes)
 
 1. Open the [Verify page](https://object-digital-passport.github.io/verify.html).

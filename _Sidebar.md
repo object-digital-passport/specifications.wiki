@@ -9,6 +9,12 @@
 
 ---
 
+**The reference website**
+
+- [Using the site](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki) — screens, wallets, troubleshooting
+
+---
+
 **🌐 Languages**
 
 - 🇬🇧 **English** (primary)

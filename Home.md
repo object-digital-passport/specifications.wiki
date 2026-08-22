@@ -21,6 +21,7 @@ And with the Object ID-compatible profile, the same passport doubles as **theft-
 | [NFC Seals](NFC-Seals) | Secure chips on physical objects: what they prove, iPhone/Android support |
 | [Object ID Profile](Object-ID-Profile) | Documenting objects so they can be recovered if stolen |
 | [FAQ](FAQ) | Costs, lost wallets, privacy, common questions |
+| [Using the reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki) | A separate wiki: this site's screens, wallet setup, what to do when something fails |
 
 ## Key links
 
