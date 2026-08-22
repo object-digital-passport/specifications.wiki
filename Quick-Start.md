@@ -4,7 +4,7 @@
 
 ## Verify an object (no wallet, no cost, 2 minutes)
 
-1. Open the [Verify page](https://object-digital-passport.github.io/object-digital-passport/verify.html).
+1. Open the [Verify page](https://object-digital-passport.github.io/verify.html).
 2. Enter the Passport ID from the object (looks like `ODP-2026-03-004829301`), or scan its QR code.
 3. Read the result: the page fetches the on-chain record, downloads the passport bundle (if the issuer hosts one), and compares cryptographic fingerprints.
 4. **Always do the human step too:** find the issuer's profile ID (like `C-482-930-174-005`) on their **official website or social profile**. The blockchain proves the record exists — the issuer's public reputation proves who stands behind it.
@@ -15,7 +15,7 @@ If you have the object's `.odpass` file (a ZIP the creator gives you), you can d
 
 1. Get a crypto wallet (MetaMask or similar) — use a **separate wallet just for ODP**, not the one with your savings.
 2. Get a little POL on the Polygon network (a few cents' worth covers many operations).
-3. Open the [Profile page](https://object-digital-passport.github.io/object-digital-passport/creator.html), connect the wallet, choose your type:
+3. Open the [Profile page](https://object-digital-passport.github.io/creator.html), connect the wallet, choose your type:
    - **C** — individual creator (artist, photographer, maker)
    - **B** — brand or studio
    - **P** — proof institution (experts, auction houses)
@@ -24,7 +24,7 @@ If you have the object's `.odpass` file (a ZIP the creator gives you), you can d
 
 ## Mint your first passport (~$0.01)
 
-1. Open the [Passport page](https://object-digital-passport.github.io/object-digital-passport/passport.html) and connect the registered wallet.
+1. Open the [Passport page](https://object-digital-passport.github.io/passport.html) and connect the registered wallet.
 2. Fill in the object: title, author, short description — these become the passport's readable **on-chain card** — plus photos and the [Object ID identification anchors](Object-ID-Profile). For a physical object the **hard minimum is enforced**: at least one photo, dimensions, materials, and distinguishing features — the passport won't mint without them. A digital object needs its exact file hash.
 3. A **seal is optional** (since v0.6): a numbered tamper-evident sticker or an NFC chip adds a stronger physical binding on top of the minimum (see [NFC Seals](NFC-Seals)) — recommended for high-value objects.
 4. Mint. The card goes on-chain readable; everything else goes as fingerprints (hashes) — photos and details stay in your `.odpass` file. Later changes (sales, damage, restoration) are recorded as **append-only events**: added, never rewritten.

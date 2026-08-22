@@ -16,5 +16,5 @@
 
 ---
 
-[Demo](https://object-digital-passport.github.io/object-digital-passport/) ·
+[Website](https://object-digital-passport.github.io/) ·
 [Spec](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md)
