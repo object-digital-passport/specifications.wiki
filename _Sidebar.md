@@ -1,5 +1,7 @@
 **Object Digital Passport**
 
+**🇬🇧 English**
+
 - [Home](Home)
 - [Quick Start](Quick-Start)
 - [How Verification Works](How-Verification-Works)
@@ -7,20 +9,18 @@
 - [Object ID Profile](Object-ID-Profile)
 - [FAQ](FAQ)
 
----
+**🇷🇺 Русский**
 
-**The reference website**
-
-- [Using the site](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki) — screens, wallets, troubleshooting
-
----
-
-**🌐 Languages**
-
-- 🇬🇧 **English** (primary)
-- 🇷🇺 [Русский](Home-ru)
+- [Главная](Home-ru)
+- [Быстрый старт](Quick-Start-ru)
+- [Как работает проверка](How-Verification-Works-ru)
+- [NFC-пломбы](NFC-Seals-ru)
+- [Object ID и профиль](Object-ID-Profile-ru)
+- [Вопросы и ответы](FAQ-ru)
 
 ---
 
-[Website](https://object-digital-passport.github.io/) ·
-[Spec](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md)
+[Verify something](https://object-digital-passport.github.io/verify.html) ·
+[Spec](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+([по-русски](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/SPEC.md)) ·
+[Repo](https://github.com/object-digital-passport/specifications)
