@@ -20,6 +20,7 @@ And with the Object ID-compatible profile, the same passport doubles as **theft-
 | [How Verification Works](How-Verification-Works) | Hashes, trust layers, and what each result means — in plain words |
 | [NFC Seals](NFC-Seals) | Secure chips on physical objects: what they prove, iPhone/Android support |
 | [Object ID Profile](Object-ID-Profile) | Documenting objects so they can be recovered if stolen |
+| [Publishing Your Profile ID](Publishing-Your-Profile-ID) | Where to publish your ID, the `.well-known/odp.json` file, and what a directory may claim |
 | [FAQ](FAQ) | Costs, lost wallets, privacy, common questions |
 | [Using the reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki) | A separate wiki: this site's screens, wallet setup, what to do when something fails |
 

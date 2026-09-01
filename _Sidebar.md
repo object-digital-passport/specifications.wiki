@@ -7,6 +7,7 @@
 - [How Verification Works](How-Verification-Works)
 - [NFC Seals](NFC-Seals)
 - [Object ID Profile](Object-ID-Profile)
+- [Publishing Your Profile ID](Publishing-Your-Profile-ID)
 - [FAQ](FAQ)
 
 **🇷🇺 Русский**
@@ -16,6 +17,7 @@
 - [Как работает проверка](How-Verification-Works-ru)
 - [NFC-пломбы](NFC-Seals-ru)
 - [Object ID и профиль](Object-ID-Profile-ru)
+- [Публикация ID профиля](Publishing-Your-Profile-ID-ru)
 - [Вопросы и ответы](FAQ-ru)
 
 ---
