@@ -36,6 +36,6 @@
 2. Если объект украден — передайте `.odpass` полиции и реестрам (или опубликуйте).
 3. Любой сможет сверить документацию с **докражными** on-chain отпечатками и меткой времени: описание доказуемо не придумано задним числом.
 
-И никогда не пишите адрес хранения объекта в публичные on-chain данные — события местонахождения публичны навсегда, записывайте только огрублённые значения ([правило приватности](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
+И никогда не пишите адрес хранения объекта в публичные on-chain данные — события местонахождения публичны навсегда, записывайте только огрублённые значения ([правило приватности](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
 
-Полные правила полей: [SPEC §9 — Passport JSON](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#9-passport-json) · обоснование модели: [REQUIREMENTS_FIELDS_V0.6.md](https://github.com/object-digital-passport/object-digital-passport/blob/main/docs/REQUIREMENTS_FIELDS_V0.6.md) (на русском).
+Полные правила полей: [SPEC §9 — Passport JSON](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json) · обоснование модели: [REQUIREMENTS_FIELDS_V0.6.md](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/REQUIREMENTS_FIELDS_V0.6.md) (на русском).

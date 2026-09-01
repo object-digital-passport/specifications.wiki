@@ -36,6 +36,6 @@ Object ID practice says: store documentation securely, release it when something
 2. If the object is stolen, hand the `.odpass` to police / registries (or publish it).
 3. Anyone can verify the documentation against the **pre-theft** on-chain fingerprints and timestamp — proving the description wasn't invented after the fact.
 
-And never put the object's storage address in public on-chain data — location events are public forever, so record only coarse values ([privacy rule](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
+And never put the object's storage address in public on-chain data — location events are public forever, so record only coarse values ([privacy rule](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
 
-Full field rules: [SPEC §9 — Passport JSON](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#9-passport-json) · design rationale: [REQUIREMENTS_FIELDS_V0.6.md](https://github.com/object-digital-passport/object-digital-passport/blob/main/docs/REQUIREMENTS_FIELDS_V0.6.md) (in Russian).
+Full field rules: [SPEC §9 — Passport JSON](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json) · design rationale: [REQUIREMENTS_FIELDS_V0.6.md](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/REQUIREMENTS_FIELDS_V0.6.md) (in Russian).

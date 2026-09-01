@@ -41,4 +41,4 @@ If you have the object's `.odpass` file (a ZIP the creator gives you), you can d
 - 📁 **Never lose your `.odpass`** — the chain can't restore it.
 - 🔑 **Never lose the wallet** — profiles can't be recovered (passports already minted stay valid).
 - 📢 **Publish your profile ID** on channels you control — it's the trust anchor. [How to do it properly](Publishing-Your-Profile-ID).
-- 🗺️ **Don't put exact locations on-chain** — mutable state is public forever ([privacy rules](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
+- 🗺️ **Don't put exact locations on-chain** — mutable state is public forever ([privacy rules](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).

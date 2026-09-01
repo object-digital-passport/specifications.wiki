@@ -42,4 +42,4 @@
 - 📁 **Не теряйте `.odpass`** — блокчейн его не восстановит.
 - 🔑 **Не теряйте кошелёк** — профиль не восстанавливается (уже выпущенные паспорта остаются действительными).
 - 📢 **Публикуйте ID профиля** на каналах, которые контролируете, — это якорь доверия. [Как сделать это правильно](Publishing-Your-Profile-ID-ru).
-- 🗺️ **Не указывайте точное местонахождение в on-chain полях** — изменяемое состояние публично навсегда ([правила приватности](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
+- 🗺️ **Не указывайте точное местонахождение в on-chain полях** — изменяемое состояние публично навсегда ([правила приватности](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).

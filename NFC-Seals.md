@@ -18,7 +18,7 @@ The v0.6 verification model is **published-key symmetric challenge-response**: t
 
 What the check **does** block: URL-only fake tags, wrong chips carrying another key, and physically opened TagTamper seals. Before reporting a scan as *high assurance*, a verifier must additionally confirm an authenticated **UID match** and an `INTACT` TagTamper state.
 
-Rule of thumb: treat an NFC PASS as one strong anchor among several, never as "authentic" by itself — a verifier that claims authenticity from a chip check alone is overselling. Full model and its honest limits: [SPEC §6 — Physical Seal](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#6-physical-seal).
+Rule of thumb: treat an NFC PASS as one strong anchor among several, never as "authentic" by itself — a verifier that claims authenticity from a chip check alone is overselling. Full model and its honest limits: [SPEC §6 — Physical Seal](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#6-physical-seal).
 
 ## Phone support
 
@@ -46,4 +46,4 @@ There is no ODP tool for it yet on any platform. NXP's own apps get part of the 
 2. Scan the live chip and import its data into the passport form — this prevents publishing a wrong UID or key on-chain.
 3. Mint; then write the verify URL onto the chip.
 
-Full walkthrough: [ISSUER_NFC_FLOW.md](https://github.com/object-digital-passport/object-digital-passport/blob/main/docs/ISSUER_NFC_FLOW.md).
+Full walkthrough: [ISSUER_NFC_FLOW.md](https://github.com/object-digital-passport/specifications/blob/main/docs/ISSUER_NFC_FLOW.md).

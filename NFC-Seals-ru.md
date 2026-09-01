@@ -18,7 +18,7 @@
 
 Что проверка **действительно** блокирует: фальшивые теги «только с URL», чужие чипы с другим ключом и физически вскрытые пломбы TagTamper. Эталонный Android-компаньон дополнительно требует аутентифицированного **совпадения UID** и статуса TagTamper `INTACT`, прежде чем пометить скан как *high assurance*.
 
-Правило: считайте NFC PASS одним сильным якорем среди нескольких, но никогда — «подлинностью» самой по себе; верификатор, объявляющий подлинность только по проверке чипа, преувеличивает. Полная модель и её честные пределы: [SPEC §6 — Physical Seal](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#6-physical-seal).
+Правило: считайте NFC PASS одним сильным якорем среди нескольких, но никогда — «подлинностью» самой по себе; верификатор, объявляющий подлинность только по проверке чипа, преувеличивает. Полная модель и её честные пределы: [SPEC §6 — Physical Seal](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#6-physical-seal).
 
 ## Поддержка телефонов
 
@@ -46,4 +46,4 @@
 2. Отсканируйте живой чип и импортируйте его данные в форму паспорта — это защищает от публикации неверного UID или ключа в блокчейне.
 3. Минтите; затем запишите на чип URL проверки.
 
-Полный сценарий: [ISSUER_NFC_FLOW.md](https://github.com/object-digital-passport/object-digital-passport/blob/main/docs/ISSUER_NFC_FLOW.md).
+Полный сценарий: [ISSUER_NFC_FLOW.md](https://github.com/object-digital-passport/specifications/blob/main/docs/ISSUER_NFC_FLOW.md).

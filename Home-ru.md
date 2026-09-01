@@ -27,8 +27,8 @@
 ## Главные ссылки
 
 - 🌐 [Эталонный сайт](https://object-digital-passport.github.io/) — проверить, зарегистрироваться и выпустить прямо в браузере
-- 📄 [Спецификация](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md) — полный протокол (на английском)
-- 💬 [Discussions](https://github.com/object-digital-passport/object-digital-passport/discussions) — вопросы и идеи (обсуждения ведём по-английски, чтобы участвовать могли все)
+- 📄 [Спецификация](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) — полный протокол (на английском)
+- 💬 [Discussions](https://github.com/object-digital-passport/specifications/discussions) — вопросы и идеи (обсуждения ведём по-английски, чтобы участвовать могли все)
 - ⚠️ **Статус Alpha:** контракт может меняться до v1 (цель — январь 2027). Пока не полагайтесь на него для долгосрочных записей.
 
 ## Какую версию описывает эта вики
@@ -40,7 +40,7 @@
 паспорта и ключи активации отдельных экземпляров; контракты и тесты готовы, но инструмента выпуска
 и страницы активации ещё нет, так что выпустить по ней ничего нельзя. Её опубликовали, чтобы
 конструкцию можно было оспорить до того, как она застынет в контракте — см. [описание
-выпуска](https://github.com/object-digital-passport/object-digital-passport/blob/main/docs/releases/v0.7.md).
+выпуска](https://github.com/object-digital-passport/specifications/blob/main/docs/releases/v0.7.md).
 
 Каждая версия `v0.x` — **отдельное поколение реестра в сети**, а не обновление: паспорта между
 ними не переезжают. Страницы про v0.7 появятся здесь, когда v0.7 будет развёрнута, а не раньше.

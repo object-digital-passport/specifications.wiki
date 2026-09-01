@@ -28,7 +28,7 @@ Core content — never, including the on-chain card (title, author, short descri
 
 ### Is my data private?
 
-Everything you put **on-chain is public forever** — including update history. Keep precise locations, personal data, and prices out of on-chain fields ([rules](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)). The `.odpass` bundle can stay fully private: mint with an empty link and share the file only with people you choose.
+Everything you put **on-chain is public forever** — including update history. Keep precise locations, personal data, and prices out of on-chain fields ([rules](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)). The `.odpass` bundle can stay fully private: mint with an empty link and share the file only with people you choose.
 
 ### Why blockchain at all?
 
@@ -40,4 +40,4 @@ Polygon PoS (cheap, established). The protocol is versioned; each 0.x line is a 
 
 ### Can I build my own app / site on ODP?
 
-Yes — MIT license, open spec, the [canonical passport.json shape](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md#9-passport-json), reference web UI and contracts in the repo. Read the [spec](https://github.com/object-digital-passport/object-digital-passport/blob/main/SPEC.md) and join [Discussions](https://github.com/object-digital-passport/object-digital-passport/discussions).
+Yes — MIT license, open spec, the [canonical passport.json shape](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json), reference web UI and contracts in the repo. Read the [spec](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) and join [Discussions](https://github.com/object-digital-passport/specifications/discussions).
