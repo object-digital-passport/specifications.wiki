@@ -1,41 +1,37 @@
-# Object ID Profile — documenting for recovery
+# Profiles and Object ID
 
-> 🇬🇧 **English** · [🇷🇺 Русский](Object-ID-Profile-ru)
+**🇬🇧 English** · [🇷🇺 Русский](https://github.com/object-digital-passport/specifications/wiki/Object-ID-Profile-ru) · [Home](https://github.com/object-digital-passport/specifications/wiki/Home)
 
-[Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) is the international checklist (ICOM) that museums, police, INTERPOL, and insurers use to describe cultural objects so they can be identified and recovered after theft. Since **v0.6**, ODP doesn't just *carry* the checklist — the passport data model is *built on it*: the identification categories are first-class fields and anchors, cryptographically timestamped.
+When an artist, shop or museum creates a passport, readers need to distinguish the person or organization registering information from the described object. That is why profiles and passports have separate identifiers.
 
-> ODP is *compatible with* the Object ID checklist. It is not affiliated with or endorsed by ICOM.
+A profile answers “who registered the information?” A passport answers “which object was described?”
 
-## One document, two jobs
-
-- **Authenticity:** hashes, anchors, and institutional proofs answer "is this the registered original?"
-- **Recovery:** the checklist answers "can this object be identified if it disappears?" — and the same *distinguishing features* (that repaired tear, that chalk mark on the stretcher) also help experts tell an original from a copy. A forger can clone a QR code; cloning a documented 3 cm repair is another matter.
-
-## The nine categories → passport fields (v0.6)
-
-| Object ID asks | Where it lives in the passport |
+| v0.7 profile | Intended for |
 | --- | --- |
-| Type of object | `domain` + `objectType` (also `physical.category`) |
-| Materials & techniques | `materials` anchor (plus `physical.medium`) — **mandatory** for physical objects |
-| Measurements | `dimensions` anchor — **mandatory** for physical objects |
-| Inscriptions & markings | `marks` anchor |
-| **Distinguishing features** | `distinguishing_features` anchor — **mandatory**; damage, repairs, defects — write each so a stranger could check it |
-| Title | `title` — stored directly **on-chain** in the passport card |
-| **Subject** (what is depicted) | `shortDescription` (on-chain card) and the full `description` |
-| Date or period | `creationDate` |
-| Maker | `authorName` (on-chain card) + `authorship.author` |
-| + Photograph | `photo` anchor — **mandatory** for physical objects |
+| C | Creator |
+| B | Brand |
+| P | Professional |
+| M | Museum or collection |
 
-All identification facts live in one `anchors[]` block inside `passport.json`, fingerprinted on-chain as `anchorsHash`. The contract **refuses to mint** a physical-object passport without the hard minimum: photo + dimensions + materials + distinguishing features. So every v0.6 passport is recovery-grade documentation by construction, not by good intentions.
+The wallet holder chooses the type. It does not establish profession, identity or institutional status. Profiles are permanent; do not publish secrets. Only B can issue editions; the other types issue unique passports. Recipients need no profile to read records.
 
-## Keep it private until you need it
+Physical descriptions use the [ICOM Object ID](https://icom.museum/en/resources/standards-guidelines/objectid/) approach: record features that help identify an item. Describe title, materials, dimensions, distinguishing features and photograph; preserve the original file and hash for digital objects. Exact required fields depend on passport type; see SPEC §9.
 
-Object ID practice says: store documentation securely, release it when something happens. ODP supports exactly that:
+P/M expert statements are added separately without altering the issuer's record. Independent directories help associate profiles with organizations but are not central identity authorities. A client may display an organization name only for an active listing with the directory operator identified.
 
-1. Mint with an **empty public link** — only fingerprints go on-chain; photos and features stay in your private `.odpass`.
-2. If the object is stolen, hand the `.odpass` to police / registries (or publish it).
-3. Anyone can verify the documentation against the **pre-theft** on-chain fingerprints and timestamp — proving the description wasn't invented after the fact.
+[SPEC §3](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Passport §9](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#9-passport-json) · [Directories](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#2210-institution-identity-and-independent-directories-a6)
 
-And never put the object's storage address in public on-chain data — location events are public forever, so record only coarse values ([privacy rule](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
+Unfamiliar terms? [Plain-language glossary](https://github.com/object-digital-passport/specifications/wiki/Glossary).
 
-Full field rules: [SPEC §9 — Passport JSON](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json) · design rationale: [REQUIREMENTS_FIELDS_V0.6.md](https://github.com/object-digital-passport/specifications/blob/main/docs/ru/REQUIREMENTS_FIELDS_V0.6.md) (in Russian).
+## Related pages
+
+- [Prepare and issue a passport](https://github.com/object-digital-passport/specifications/wiki/Issue-a-Passport)
+- [Statements and concerns](https://github.com/object-digital-passport/specifications/wiki/Statements-and-Concerns)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#3-profile-id) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** reference · **Version:** v0.7 · **Status:** informative

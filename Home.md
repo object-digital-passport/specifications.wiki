@@ -1,47 +1,74 @@
-# Welcome to Object Digital Passport 👋
+# Welcome to ODP
 
-> 🇬🇧 **English** · [🇷🇺 Русский](Home-ru)
+**🇬🇧 English** · [🇷🇺 Русский](https://github.com/object-digital-passport/specifications/wiki/Home-ru)
 
-**Object Digital Passport (ODP)** is an open standard for giving real things — artworks, limited-edition products, archival documents — a digital passport that anyone can verify, free, forever. No company in the middle, no subscription: just a public registry on the Polygon blockchain and open-source tools.
+Imagine buying a painting from an artist. Twenty years later it goes to a museum. The artist's website has closed, photographs are scattered among different people, and the paper certificate is missing. How can anyone find out what was originally recorded and which documents belong to that record?
 
-A passport proves three things:
+**Object Digital Passport (ODP) is an open standard for digital passports of objects.** It helps preserve information about things and independently check supplied materials, even as owners, websites and applications change.
 
-1. **When** the object was registered (blockchain timestamp),
-2. **Who** registered it (a public profile ID you can check on the issuer's own website),
-3. **That the description hasn't changed** since (cryptographic fingerprints — hashes).
+## What is a digital passport?
 
-And with the Object ID-compatible profile, the same passport doubles as **theft-recovery documentation** for police, insurers, and registries.
+It is not a person's passport or a bank card. It is a record about a particular item, work or digital file with its own number, called an identifier.
 
-## Where to go next
+For example, an artist describes a painting, photographs it and registers a passport. The public Polygon blockchain — a shared network, not an ODP server — retains a short card: title, declared authorship, description, who registered the information and when, and digital fingerprints of the materials.
 
-| Page | What's there |
+Detailed photographs and documents can be kept locally, handed to another person or published online. The passport number helps locate the record; fingerprints help check whether received materials match those registered.
+
+**A passport is a verifiable starting point for an object's history.** It does not automatically establish authenticity and is not proof of legal ownership.
+
+## Why is this useful?
+
+| Everyday situation | How ODP helps |
 | --- | --- |
-| [Quick Start](Quick-Start) | Verify an object in 2 minutes; register and mint your first passport |
-| [How Verification Works](How-Verification-Works) | Hashes, trust layers, and what each result means — in plain words |
-| [NFC Seals](NFC-Seals) | Secure chips on physical objects: what they prove, iPhone/Android support |
-| [Object ID Profile](Object-ID-Profile) | Documenting objects so they can be recovered if stolen |
-| [Publishing Your Profile ID](Publishing-Your-Profile-ID) | Where to publish your ID, the `.well-known/odp.json` file, and what a directory may claim |
-| [FAQ](FAQ) | Costs, lost wallets, privacy, common questions |
-| [Using the reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki) | A separate wiki: this site's screens, wallet setup, what to do when something fails |
+| An artist sells a work and loses contact with the buyer | The registered card is stored on the blockchain independently of the artist, buyer and ODP team. |
+| A manufacturer's website closes | Reading the card does not need that site. Preserved document copies can be checked separately. |
+| Supplied photos might have been replaced | File fingerprints can be compared. |
+| A museum discovers new information | A separate statement can be added without rewriting the original record. |
 
-## Key links
+## Why is a passport designed to last for decades?
 
-- 🌐 [Reference website](https://object-digital-passport.github.io/) — verify, register and issue in the browser
-- 📄 [Specification](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) — the full protocol, rendered
-- 💬 [Discussions](https://github.com/object-digital-passport/specifications/discussions) — questions and ideas welcome
-- ⚠️ **Alpha status:** the contract may still change before v1 (target: January 2027). Don't rely on it for long-term records yet.
+The card is registered once on the blockchain. It needs no renewal, subscription or ODP website. Even if the project team stops working, the records are not deleted from network history. New applications can read them using the same rules.
 
-## Which version this wiki describes
+Keep multiple copies of photographs and documents. [More about longevity and storage](https://github.com/object-digital-passport/specifications/wiki/Storage-and-Hosting#why-a-passport-does-not-depend-on-one-service).
 
-These pages describe **v0.6**, which is what is deployed on Polygon mainnet and what the website
-and apps talk to today. Everything here is accurate for it.
+## Find your situation
 
-**v0.7 exists as a pre-release and is deployed nowhere.** It adds edition passports and per-unit
-activation keys; the contracts and tests are done, but no issuer tooling and no activation page
-exist yet, so nothing can be issued under it. It was published so the design can be argued with
-before it is set in a contract — see the [release
-note](https://github.com/object-digital-passport/specifications/blob/main/docs/releases/v0.7.md).
+| Who you are or what you need | Start here |
+| --- | --- |
+| Artist, photographer or maker | [From making a work to handing it over](https://github.com/object-digital-passport/specifications/wiki/For-Artists) |
+| Buying something or already have a passport | [What to check before and after purchase](https://github.com/object-digital-passport/specifications/wiki/For-Buyers) |
+| Producing goods, merchandise or editions | [How to document products](https://github.com/object-digital-passport/specifications/wiki/For-Brands) |
+| Museum, collection or expertise | [How to preserve and supplement records](https://github.com/object-digital-passport/specifications/wiki/For-Museums) |
 
-Each `v0.x` is a **separate on-chain registry generation**, not an upgrade: passports do not
-migrate between them. This wiki gains v0.7 pages when v0.7 is deployed, not before.
+Just curious? Read [how a passport is checked](https://github.com/object-digital-passport/specifications/wiki/How-Verification-Works) or the [Plain-language glossary](https://github.com/object-digital-passport/specifications/wiki/Glossary).
 
+## Try it without registering
+
+Reading an existing passport needs no account, cryptocurrency wallet or purchase of cryptocurrency. You need the passport number and information about the registry version in which it was created.
+
+[Open the v0.7 web verifier](https://object-digital-passport.github.io/verify-07.html) · [Step-by-step guide](https://github.com/object-digital-passport/specifications/wiki/Quick-Start)
+
+## How much does it cost?
+
+ODP charges no protocol fee. Reading requires no paid transaction. Creating a passport incurs a fee charged by the Polygon blockchain for processing and recording the operation. The amount varies with network conditions; it is not a payment to ODP. Paid hosting and other third-party services may cost extra.
+
+## Explore further
+
+- [Where are photos and documents stored?](https://github.com/object-digital-passport/specifications/wiki/Storage-and-Hosting)
+- [Can an item be protected against counterfeiting?](https://github.com/object-digital-passport/specifications/wiki/NFC-Seals)
+- [Frequently asked questions](https://github.com/object-digital-passport/specifications/wiki/FAQ)
+- [Why are project versions still changing?](https://github.com/object-digital-passport/specifications/wiki/Versions-and-Releases)
+
+## The future of ODP
+
+[ODP Roadmap](https://github.com/object-digital-passport/specifications/wiki/Roadmap) · [v0.8 — next generation](https://github.com/object-digital-passport/specifications/wiki/V0.8) · [v1.0 — stable standard goals](https://github.com/object-digital-passport/specifications/wiki/V1.0-Goals) · [Future research](https://github.com/object-digital-passport/specifications/wiki/Future-Research)
+
+## For developers and AI agents
+
+[First local test](https://github.com/object-digital-passport/specifications/wiki/Developer-Quick-Start) · [Technical source map](https://github.com/object-digital-passport/specifications/wiki/Agent-Guide) · [Normative specification](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md)
+
+Human explanations and technical rules are different layers of the same documentation.
+
+---
+
+Documentation pre-release [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1); protocol v0.7. The project is in development; not every described capability is available in every application. [Exact protocol rules](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview).

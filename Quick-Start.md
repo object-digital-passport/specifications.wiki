@@ -1,44 +1,35 @@
 # Quick Start
 
-> 🇬🇧 **English** · [🇷🇺 Русский](Quick-Start-ru)
+**🇬🇧 English** · [🇷🇺 Русский](https://github.com/object-digital-passport/specifications/wiki/Quick-Start-ru) · [Home](https://github.com/object-digital-passport/specifications/wiki/Home)
 
-> This walks through the **reference website** as one worked example. Anything specific to
-> that site — screens, buttons, wallet problems — is documented in its own wiki:
-> **[Using the reference website](https://github.com/object-digital-passport/object-digital-passport.github.io/wiki)**. The rules below hold for any implementation.
+Someone gave you a digital passport number, for example with a purchase or an artwork. Reading it is rather like opening a public product information card. You do not need to create a profile or understand cryptocurrency.
 
-## Verify an object (no wallet, no cost, 2 minutes)
+To follow the example, you need a valid passport number (ID) and the original registry version. If you do not have them, ask the person who gave you the passport.
 
-1. Open the [Verify page](https://object-digital-passport.github.io/verify.html).
-2. Enter the Passport ID from the object (looks like `ODP-2026-03-004829301`), or scan its QR code.
-3. Read the result: the page fetches the on-chain record, downloads the passport bundle (if the issuer hosts one), and compares cryptographic fingerprints.
-4. **Always do the human step too:** find the issuer's profile ID (like `C-482-930-174-005`) on their **official website or social profile**. The blockchain proves the record exists — the issuer's public reputation proves who stands behind it.
+## If someone gives you a passport
 
-If you have the object's `.odpass` file (a ZIP the creator gives you), you can drop it into the Verify page and check it offline-style — no hosting needed.
+1. Obtain the passport ID and original generation. Keep the archive if supplied.
+2. Open the [v0.7 verifier](https://object-digital-passport.github.io/verify-07.html) for v0.7 records. Use the appropriate [historical verifier](https://object-digital-passport.github.io/verify.html) for earlier generations.
+3. Read the card, date and status. Compare the full issuer profile ID with independently trusted sources published by that issuer.
+4. Import the archive if available and inspect the results. Compare the photographs and description with the object.
 
-## Register a profile (one-time, ~$0.01)
+Reading needs no wallet, signature or paid transaction. Never disclose a recovery phrase.
 
-1. Get a crypto wallet (MetaMask or similar) — use a **separate wallet just for ODP**, not the one with your savings.
-2. Get a little POL on the Polygon network (a few cents' worth covers many operations).
-3. Open the [Profile page](https://object-digital-passport.github.io/creator.html), connect the wallet, choose your type:
-   - **C** — individual creator (artist, photographer, maker)
-   - **B** — brand or studio
-   - **P** — proof institution (experts, auction houses)
-   - **M** — museum or collection
-4. You'll receive a permanent profile ID. **Publish it on your website and social profiles** — visibly. That public link is what makes your passports trustworthy.
-5. If you registered as a brand, museum or institution, also upload `/.well-known/odp.json` to your domain — a small static file that lets software confirm the ID without a human checking by hand. See [Publishing Your Profile ID](Publishing-Your-Profile-ID).
+**Outcome:** you located the card and know which information is confirmed and which requires materials or independent evidence. If a record is missing or the network is unavailable, do not infer counterfeiting.
 
-## Mint your first passport (~$0.01)
+Want to register an object? [Prepare and issue a passport](https://github.com/object-digital-passport/specifications/wiki/Issue-a-Passport)
 
-1. Open the [Passport page](https://object-digital-passport.github.io/passport.html) and connect the registered wallet.
-2. Fill in the object: title, author, short description — these become the passport's readable **on-chain card** — plus photos and the [Object ID identification anchors](Object-ID-Profile). For a physical object the **hard minimum is enforced**: at least one photo, dimensions, materials, and distinguishing features — the passport won't mint without them. A digital object needs its exact file hash.
-3. A **seal is optional** (since v0.6): a numbered tamper-evident sticker or an NFC chip adds a stronger physical binding on top of the minimum (see [NFC Seals](NFC-Seals)) — recommended for high-value objects.
-4. Mint. The card goes on-chain readable; everything else goes as fingerprints (hashes) — photos and details stay in your `.odpass` file. Later changes (sales, damage, restoration) are recorded as **append-only events**: added, never rewritten.
-5. **Download and keep the `.odpass` bundle.** It's your passport's full content; the chain only stores its fingerprint. Host it publicly (then everyone can verify via the web), or keep it private and share on request.
-6. Put the Passport ID on the object: printed, QR code, or NFC.
+Unfamiliar terms? [Plain-language glossary](https://github.com/object-digital-passport/specifications/wiki/Glossary).
 
-## Golden rules
+## Related pages
 
-- 📁 **Never lose your `.odpass`** — the chain can't restore it.
-- 🔑 **Never lose the wallet** — profiles can't be recovered (passports already minted stay valid).
-- 📢 **Publish your profile ID** on channels you control — it's the trust anchor. [How to do it properly](Publishing-Your-Profile-ID).
-- 🗺️ **Don't put exact locations on-chain** — mutable state is public forever ([privacy rules](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)).
+- [How Verification Works](https://github.com/object-digital-passport/specifications/wiki/How-Verification-Works)
+- [Prepare and issue a passport](https://github.com/object-digital-passport/specifications/wiki/Issue-a-Passport)
+
+## Normative source
+
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#11-verification-algorithm) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
+
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
+
+**Type:** tutorial · **Version:** v0.7 · **Status:** informative

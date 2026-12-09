@@ -1,43 +1,44 @@
 # FAQ
 
-> 🇬🇧 **English** · [🇷🇺 Русский](FAQ-ru)
+**🇬🇧 English** · [🇷🇺 Русский](https://github.com/object-digital-passport/specifications/wiki/FAQ-ru) · [Home](https://github.com/object-digital-passport/specifications/wiki/Home)
 
-### How much does it cost?
+**Do I need a wallet?** Not to read or check. Profile registration and issuance require a wallet transaction.
 
-Registering a profile: ~$0.01. Minting a passport: ~$0.01–0.03. Verifying: **always free**. These are Polygon network fees — the ODP protocol itself charges nothing, ever.
+**How much does a passport cost?** ODP charges no protocol fee. Polygon charges a variable fee for processing and recording an operation on the blockchain. This is not a payment to ODP. Third-party network access and hosting may cost money.
 
-### Do I need to understand crypto?
+**What if I lose the .odpass?** The card remains readable in the original registry. Lost originals cannot be reconstructed from hashes.
 
-Only the basics: install a wallet, keep its recovery phrase safe, top it up with a couple dollars of POL. Use a dedicated wallet for ODP, separate from any savings.
+**What if a website closes?** The record does not depend on it. Materials can be obtained from another host or archive if preserved.
 
-### What if I lose my wallet?
+**Can a passport be edited?** No. There is a limited revocation window before print finalization; later corrections require a new passport and separate explanation.
 
-Your profile ID and all minted passports **stay valid forever** — nothing on the chain is lost. But you can't mint new passports under that profile or update existing ones. There is no recovery; that's the price of no-one-in-the-middle. Back up your recovery phrase on paper.
+**Does this prove authenticity?** ODP helps check registered information, but independent examination of the object, issuer and evidence is needed.
 
-### What if I lose the `.odpass` file?
+**Is this an NFT or mandatory European DPP?** No. ODP requires no NFT and does not replace the regulatory EU DPP.
 
-The on-chain record (fingerprints, timestamp, issuer) survives, but the full description, photos, and files it fingerprinted are gone unless you have a copy. Treat `.odpass` like the artwork's certificate: multiple copies, safe places.
+**How can I propose an improvement?** [Discussions](https://github.com/object-digital-passport/specifications/discussions), [Research](https://github.com/object-digital-passport/research), [Playground](https://github.com/object-digital-passport/playground).
 
-### Can a passport be faked?
+**I know nothing about blockchain. Is that a problem?** No. Reading a passport does not require buying cryptocurrency, learning programming or creating a profile.
 
-The record can't be forged — but anyone can register *something* and print a QR code. That's why verification has a human step: check that the issuer's profile ID is published on their official website. A passport from an unverifiable issuer proves only that someone paid a cent to register a record.
+**Where is the passport itself?** The short card is in a public registry. Full materials can be stored in an .odpass archive or published online. See [Storage and Hosting](https://github.com/object-digital-passport/specifications/wiki/Storage-and-Hosting).
 
-### Can I edit a passport after minting?
+**Can someone copy the QR?** Yes. Compare the object with the description and photographs; the code only locates a record.
 
-Core content — never, including the on-chain card (title, author, short description): a typo there means revoking and issuing a fresh passport. What changes over time — owner, status, coarse location, condition, damage, restoration — is recorded as **append-only events** since v0.6: new entries are added, nothing is ever rewritten, and the full history stays visible. The hosting link can be updated, and institutions can add proof records over time.
+**If the ODP project ends, does everything disappear?** No. The card is stored on the Polygon blockchain, not a project server. Other applications can read it through independent network nodes. Keep your own document copies. [More about longevity and its boundaries](https://github.com/object-digital-passport/specifications/wiki/Storage-and-Hosting#why-a-passport-does-not-depend-on-one-service).
 
-### Is my data private?
+**Can a passport replace a receipt or contract?** No. It documents registered information, not transfer of legal ownership.
 
-Everything you put **on-chain is public forever** — including update history. Keep precise locations, personal data, and prices out of on-chain fields ([rules](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#immutable-core-vs-append-only-events-normative)). The `.odpass` bundle can stay fully private: mint with an empty link and share the file only with people you choose.
+**I'm an artist. Where do I start?** [The artist journey](https://github.com/object-digital-passport/specifications/wiki/For-Artists) explains what to prepare and hand over.
 
-### Why blockchain at all?
+**What are hashes, wallets and registries?** See the [plain-language glossary](https://github.com/object-digital-passport/specifications/wiki/Glossary).
 
-Because the alternative is a company database. Companies close, get acquired, change terms. A public chain record outlives them — verification will work in 50 years, from any country, with no permission from anyone. And nobody (including the project author) can quietly edit history.
+## Related pages
 
-### Which blockchain, and can it change?
+- [Quick Start](https://github.com/object-digital-passport/specifications/wiki/Quick-Start)
+- [Storage and Hosting](https://github.com/object-digital-passport/specifications/wiki/Storage-and-Hosting)
 
-Polygon PoS (cheap, established). The protocol is versioned; each 0.x line is a separate registry. A stable v1 with defined migration rules is the target (~January 2027).
+## Normative source
 
-### Can I build my own app / site on ODP?
+[SPEC v0.7, pinned revision](https://github.com/object-digital-passport/specifications/blob/664455e981ccbbb62859ea5f78495fee316e32b5/SPEC.md#1-overview) · [Current SPEC](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md)
 
-Yes — MIT license, open spec, the [canonical passport.json shape](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md#9-passport-json), reference web UI and contracts in the repo. Read the [spec](https://github.com/object-digital-passport/specifications/blob/main/SPEC.md) and join [Discussions](https://github.com/object-digital-passport/specifications/discussions).
+This guide explains the rules; it does not replace the English SPEC. A standard capability is not evidence of client readiness.
