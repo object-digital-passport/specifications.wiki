@@ -4,11 +4,11 @@
 
 ODP находится в активной разработке. Публичная дорожная карта описывает направление развития стандарта и его экосистемы; предложения не являются обещаниями или выпущенными функциями.
 
-<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/63ca67604c48ca0033d77354ab791e736f3b08e3/docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/3866560b9b2456fc2ca87dbb6936bca179468060/docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
 
 | Этап | Направление |
 | --- | --- |
-| [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Актуальный предпрелиз документации и инструментов; протокол v0.7 развёрнут в Polygon. Проверки соответствия и независимый аудит остаются открытыми. |
+| [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) | Актуальный релиз документации и инструментов; протокол v0.7 развёрнут в Polygon. Проверки соответствия и независимый аудит остаются открытыми. |
 | [v0.8](https://github.com/object-digital-passport/specifications/wiki/V0.8-ru) | Прототипирование истории объекта, товарных идентификаторов, ссылок для обычной камеры и исследование физических идентификаторов. |
 | Промежуточные версии | Могут понадобиться по результатам испытаний и обратной связи. |
 | [v1.0](https://github.com/object-digital-passport/specifications/wiki/V1.0-Goals-ru) | Цель — стабильное долгосрочное неизменяемое ядро в 2027 году; выпуск зависит от выполнения критериев [#202](https://github.com/object-digital-passport/specifications/issues/202). |

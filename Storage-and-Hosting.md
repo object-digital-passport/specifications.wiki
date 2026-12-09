@@ -6,7 +6,7 @@ You may have a passport number, a photo on a website, and original documents on 
 
 Think of a passport as a public registry card with supporting materials that can be stored separately.
 
-<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/63ca67604c48ca0033d77354ab791e736f3b08e3/docs/assets/hash-verification-en.svg" width="550" alt="At registration the same prepared materials are hashed for Polygon and preserved in .odpass, completed after confirmation with the receipt and service files. Verification compares recomputed hashes with registered commitments; missing materials remain unchecked."></p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/3866560b9b2456fc2ca87dbb6936bca179468060/docs/assets/hash-verification-en.svg" width="550" alt="At registration the same prepared materials are hashed for Polygon and preserved in .odpass, completed after confirmation with the receipt and service files. Verification compares recomputed hashes with registered commitments; missing materials remain unchecked."></p>
 
 **The central principle of ODP:** it does not matter whether materials come from a website or an `.odpass` archive. The application recalculates hashes of the description and available committed files and compares them with the corresponding hashes on the blockchain. A match confirms integrity of the checked data; a mismatch fails the check. Missing materials remain unchecked.
 
