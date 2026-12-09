@@ -6,7 +6,7 @@ ODP is still developing. If you create a passport today, you may wonder what hap
 
 Before a stable release ODP develops through generations. Each new core generation has a separate contract. Profiles and passports belong to the original generation; moving to a new one requires new registration, while historical records remain readable via their original registry.
 
-<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/3866560b9b2456fc2ca87dbb6936bca179468060/docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7.1 (protocol v0.7), v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/11ce5b0ae2e11ff1a8f1f7dd06f6d2a9dea0ee03/docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7.1 (protocol v0.7), v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
 v0.7 was deployed on Polygon mainnet on 25 September 2026. Other intermediate versions may follow v0.8; plans will evolve in response to feedback. [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) is the current documentation and tooling release (9 December 2026); the deployed protocol remains v0.7. This update does not change the core address. v0.8 is not deployed.
 

@@ -6,7 +6,7 @@ ODP ещё развивается. Если вы создали паспорт �
 
 ODP до стабильного релиза развивается по поколениям. Каждое новое поколение ядра получает отдельный контракт. Профили и паспорта относятся к исходному поколению; при переходе на новое они регистрируются заново, но старые записи остаются читаемыми через исходный реестр.
 
-<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/3866560b9b2456fc2ca87dbb6936bca179468060/docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/11ce5b0ae2e11ff1a8f1f7dd06f6d2a9dea0ee03/docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
 
 v0.7 развёрнута в основной сети Polygon 25 сентября 2026 года. После v0.8 возможны другие промежуточные версии; планы будут уточняться с учётом обратной связи. [v0.7.1](https://github.com/object-digital-passport/specifications/releases/tag/v0.7.1) — актуальный релиз документации и инструментов (9 декабря 2026 года); развёрнутый протокол остаётся v0.7. Обновление не меняет адрес ядра. v0.8 пока не развёрнута.
 

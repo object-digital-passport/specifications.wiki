@@ -4,7 +4,7 @@
 
 ODP находится в активной разработке. Публичная дорожная карта описывает направление развития стандарта и его экосистемы; предложения не являются обещаниями или выпущенными функциями.
 
-<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/3866560b9b2456fc2ca87dbb6936bca179468060/docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/11ce5b0ae2e11ff1a8f1f7dd06f6d2a9dea0ee03/docs/assets/roadmap-aligned-ru.svg" width="550" alt="v0.7.1 (протокол v0.7), v0.8, возможные промежуточные версии, v1.0 — цель 2027"></p>
 
 | Этап | Направление |
 | --- | --- |

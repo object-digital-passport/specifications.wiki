@@ -4,7 +4,7 @@
 
 ODP is in active development. The public roadmap describes the direction of the standard and its ecosystem; proposals are not promises or released features.
 
-<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/3866560b9b2456fc2ca87dbb6936bca179468060/docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7.1 (protocol v0.7), v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/object-digital-passport/specifications/11ce5b0ae2e11ff1a8f1f7dd06f6d2a9dea0ee03/docs/assets/roadmap-aligned-en.svg" width="550" alt="v0.7.1 (protocol v0.7), v0.8, possible intermediate versions, v1.0 — 2027 goal"></p>
 
 | Stage | Direction |
 | --- | --- |
